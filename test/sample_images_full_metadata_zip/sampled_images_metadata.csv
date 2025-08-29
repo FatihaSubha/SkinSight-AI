@@ -1,0 +1,8 @@
+lesion_id,image_id,dx,dx_type,age,sex,localization,image_path
+HAM_0000973,ISIC_0025222,bkl,histo,65.0,female,face,/kaggle/input/skin-cancer-mnist-ham10000/HAM10000_images_part_1/ISIC_0025222.jpg
+HAM_0002612,ISIC_0031180,nv,follow_up,35.0,male,abdomen,/kaggle/input/skin-cancer-mnist-ham10000/HAM10000_images_part_2/ISIC_0031180.jpg
+HAM_0002129,ISIC_0025903,df,consensus,60.0,male,abdomen,/kaggle/input/skin-cancer-mnist-ham10000/HAM10000_images_part_1/ISIC_0025903.jpg
+HAM_0000483,ISIC_0033643,mel,histo,70.0,male,lower extremity,/kaggle/input/skin-cancer-mnist-ham10000/HAM10000_images_part_2/ISIC_0033643.jpg
+HAM_0004097,ISIC_0025677,vasc,consensus,50.0,female,abdomen,/kaggle/input/skin-cancer-mnist-ham10000/HAM10000_images_part_1/ISIC_0025677.jpg
+HAM_0005947,ISIC_0028079,bcc,histo,65.0,female,upper extremity,/kaggle/input/skin-cancer-mnist-ham10000/HAM10000_images_part_1/ISIC_0028079.jpg
+HAM_0003380,ISIC_0027343,akiec,histo,75.0,female,lower extremity,/kaggle/input/skin-cancer-mnist-ham10000/HAM10000_images_part_1/ISIC_0027343.jpg
